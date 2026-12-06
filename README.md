@@ -1,7 +1,24 @@
-## Hi there 👋
+<h1>Hi, I'm Andrew
+
+<h2>👨‍💻 Data Science Projects:</h2>
+
+- <b>Statistical Computing</b>
+  - [Bootstrapping](https://github.com/)
+  - [Optimization Algorithm](https://github.com/)
+- <b>Web Development</b>
+  - [Movie Selector](https://github.com/)
+- <b>Shiny App</b>
+  - [Speed Camera](https://github.com/)
+
+<h2> 🤳 Connect with me:</h2>
+
+[<img align="left" alt="Andrewyung| LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+
+
+[linkedin]: https://linkedin.com/in/andrew-yung1
 
 <!--
-**Andreww-Yung/Andreww-Yung** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
