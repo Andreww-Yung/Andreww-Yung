@@ -6,7 +6,7 @@
   - [Bootstrapping](https://github.com/Andreww-Yung/Non-parametric-and-parametric-bootstrap)
   - [Multivariate Optimization Algorithm](https://github.com/Andreww-Yung/Multivariate-optimization)
 - <b>Web Development</b>
-  - [Movie Selector](https://github.com/)
+  - [Movie Planner](https://github.com/)
 - <b>Shiny App</b>
   - [Speed Camera](https://github.com/)
 
