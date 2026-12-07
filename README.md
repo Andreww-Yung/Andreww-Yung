@@ -3,6 +3,7 @@
 <h2>👨‍💻 Data Science Projects:</h2>
 
 - <b>Statistical Computing</b>
+  - [PRNGs Following a PDF](https://github.com/Andreww-Yung)
   - [Bootstrapping](https://github.com/Andreww-Yung/Non-parametric-and-parametric-bootstrap)
   - [Multivariate Optimization Algorithm](https://github.com/Andreww-Yung/Multivariate-optimization)
 - <b>Web Development</b>
