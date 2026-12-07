@@ -4,7 +4,7 @@
 
 - <b>Statistical Computing</b>
   - [Bootstrapping](https://github.com/)
-  - [Multivariate Optimization Algorithm](https://github.com/)
+  - [Multivariate Optimization Algorithm]([https://github.com/](https://github.com/Andreww-Yung/Multivariate-optimization))
 - <b>Web Development</b>
   - [Movie Selector](https://github.com/)
 - <b>Shiny App</b>
